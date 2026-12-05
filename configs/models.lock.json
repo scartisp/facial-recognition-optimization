@@ -1,7 +1,16 @@
 {
   "liveness_repo": {
     "url": "https://github.com/facenox/face-antispoof-onnx",
-    "commit": "fa6489fb221dcf6b803095ab4b15a0fa0f56cfe5"
+    "commit": "fa6489fb221dcf6b803095ab4b15a0fa0f56cfe5",
+    "commit_date": "2026-08-26T22:42:37+08:00",
+    "cloned": "2026-10-04"
+  },
+  "recognizer_pack": {
+    "name": "buffalo_sc",
+    "url": "https://github.com/deepinsight/insightface/releases/download/model-zoo/buffalo_sc.zip",
+    "downloaded_by": "insightface==2.1 (pip), into ~/.insightface/models/buffalo_sc/",
+    "downloaded": "2026-10-04",
+    "files": ["det_500m.onnx", "w600k_mbf.onnx"]
   },
   "files": {
     "liveness/best_model.onnx": "AF2381B88F38769222ED93379E12444E2A50814575DE1C46170DE570C55A42B6",
@@ -18,12 +27,22 @@
   },
   "msu-mfsd": {
     "url": "https://github.com/sunny3/MSU-MFSD",
-    "commit": "85df0b661a9360687fa0a53c58f19e74cfcbc6ee"
+    "commit": "85df0b661a9360687fa0a53c58f19e74cfcbc6ee",
+    "commit_date": "2022-08-27T16:59:39+03:00",
+    "cloned": "2026-10-04"
   },
   "LFW": {
-    "url": "https://www.kaggle.com/datasets/jessicali9530/lfw-dataset?resource=download"
+    "url": "https://www.kaggle.com/datasets/jessicali9530/lfw-dataset?resource=download",
+    "file": "data/lfw/archive.zip",
+    "bytes": 117895655,
+    "sha256": "FFF0F15B1F848F0D834F8DF58CA2E3273BDA21E37BD9A895ACF66DE60521BA10",
+    "downloaded": "2026-10-04"
   },
   "anti-spoofing-kaggle": {
-    "url": "https://www.kaggle.com/datasets/tapakah68/anti-spoofing"
+    "url": "https://www.kaggle.com/datasets/tapakah68/anti-spoofing",
+    "file": "data/anti-spoofing-kaggle/archive.zip",
+    "bytes": 1441857612,
+    "sha256": "6F8B881BDEC584CE87457A8AF853395210A3A2469BF0EE6AE3CDBFB6D0A91EE9",
+    "downloaded": "2026-10-04"
   }
 }

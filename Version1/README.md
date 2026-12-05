@@ -19,6 +19,8 @@ Run in this order from the Version1 folder with the venv active:
   4. python bench\bench.py --label pc latency/memory/CPU time -> results\processed\bench_pc.csv (use --label pi on the Pi)
      python bench\bench.py --label pc --isolated   model-only timing
   5. python eval\plots.py --bench pc  figures -> results\figures\
+  6. python eval\export_manifests.py  per-sample metadata (no pixels) -> results\raw\dataset_manifests\
+     (dataset links, versions and what is in the repo: ..\DATA.md)
 
 On the Pi (same order, skipping 1-2: copy private\cache and models\int8 from the PC instead):
   python eval/run_eval.py --label pi            accuracy on ARM -> results/processed/pi/

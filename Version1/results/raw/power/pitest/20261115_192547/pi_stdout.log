@@ -1,0 +1,30 @@
+POWER label=pitest cells=2 seconds=20.0 repeats=1
+PHASE {"cell": "baseline", "phase": "idle", "event": "start", "t": 1794788756.8945518, "cpu_temp_c": 44.79}
+PHASE {"cell": "baseline", "phase": "idle", "event": "end", "t": 1794788776.8954608, "cpu_temp_c": 43.329}
+PHASE {"cell": "rec-fp32_live-fp32", "phase": "load", "event": "start", "t": 1794788778.4349835}
+PHASE {"cell": "rec-fp32_live-fp32", "phase": "load", "event": "end", "t": 1794788787.816693, "rss_mb": 1998.8203125}
+PHASE {"cell": "rec-fp32_live-fp32", "phase": "warmup", "event": "start", "t": 1794788787.816801}
+/home/simion/facial-recognition-optimization/Version1/.venv/lib/python3.11/site-packages/insightface/utils/face_align.py:23: FutureWarning: `estimate` is deprecated since version 0.26 and will be removed in version 2.2. Please use `SimilarityTransform.from_estimate` class constructor instead.
+  tform.estimate(lmk, dst)
+PHASE {"cell": "rec-fp32_live-fp32", "phase": "warmup", "event": "end", "t": 1794788798.9264057}
+PHASE {"cell": "rec-fp32_live-fp32", "phase": "sustained", "event": "start", "t": 1794788798.9289348, "cpu_temp_c": 55.504}
+/home/simion/facial-recognition-optimization/Version1/.venv/lib/python3.11/site-packages/insightface/utils/face_align.py:23: FutureWarning: `estimate` is deprecated since version 0.26 and will be removed in version 2.2. Please use `SimilarityTransform.from_estimate` class constructor instead.
+  tform.estimate(lmk, dst)
+PHASE {"cell": "rec-fp32_live-fp32", "phase": "sustained", "event": "end", "t": 1794788819.0817876, "frames": 91, "cpu_temp_c": 58.913}
+RESULT {"cell": "rec-fp32_live-fp32", "seconds": 20.15264402799994, "frames": 91, "fps": 4.51553651588175, "warmup_excluded": 50, "total_ms": {"p50": 221.28501399993183, "p95": 222.75945949991183, "mean": 221.36694049449542, "std": 0.6378761511619732, "min": 220.40050399982647, "max": 223.41872700008025}, "cpu_ms_per_frame": 678.340769043956, "rss_mb": {"median": 2001.224609375, "max": 2001.2421875}, "cpu_freq_mhz": {"min": 1800.0, "max": 1800.0}, "cpu_temp_c": {"start": 55.504, "end": 58.913}, "throttled": {"start": "0x0", "end": "0x0"}, "host": {"platform": "Linux-6.18.50+rpt-rpi-v8-aarch64-with-glibc2.41", "machine": "aarch64", "processor": "", "cpu_count_logical": 4, "cpu_count_physical": 4, "python": "3.11.17", "onnxruntime": "1.30.0", "opencv": "4.12.0", "numpy": "2.2.6", "device_model": "Raspberry Pi 4 Model B Rev 1.5"}}
+PHASE {"cell": "rec-fp32_live-fp32", "phase": "idle", "event": "start", "t": 1794788819.7300847, "cpu_temp_c": 55.504}
+PHASE {"cell": "rec-fp32_live-fp32", "phase": "idle", "event": "end", "t": 1794788829.7312348, "cpu_temp_c": 50.634}
+PHASE {"cell": "rec-int8pt_live-int8pt", "phase": "load", "event": "start", "t": 1794788831.2769353}
+PHASE {"cell": "rec-int8pt_live-int8pt", "phase": "load", "event": "end", "t": 1794788840.4141364, "rss_mb": 332.57421875}
+PHASE {"cell": "rec-int8pt_live-int8pt", "phase": "warmup", "event": "start", "t": 1794788840.4142447}
+/home/simion/facial-recognition-optimization/Version1/.venv/lib/python3.11/site-packages/insightface/utils/face_align.py:23: FutureWarning: `estimate` is deprecated since version 0.26 and will be removed in version 2.2. Please use `SimilarityTransform.from_estimate` class constructor instead.
+  tform.estimate(lmk, dst)
+PHASE {"cell": "rec-int8pt_live-int8pt", "phase": "warmup", "event": "end", "t": 1794788852.9723537}
+PHASE {"cell": "rec-int8pt_live-int8pt", "phase": "sustained", "event": "start", "t": 1794788852.974944, "cpu_temp_c": 59.4}
+/home/simion/facial-recognition-optimization/Version1/.venv/lib/python3.11/site-packages/insightface/utils/face_align.py:23: FutureWarning: `estimate` is deprecated since version 0.26 and will be removed in version 2.2. Please use `SimilarityTransform.from_estimate` class constructor instead.
+  tform.estimate(lmk, dst)
+PHASE {"cell": "rec-int8pt_live-int8pt", "phase": "sustained", "event": "end", "t": 1794788873.1283703, "frames": 80, "cpu_temp_c": 61.348}
+RESULT {"cell": "rec-int8pt_live-int8pt", "seconds": 20.153024677000303, "frames": 80, "fps": 3.969627452066797, "warmup_excluded": 50, "total_ms": {"p50": 251.70197050010756, "p95": 252.86314160002803, "mean": 251.82547743748955, "std": 0.7993302555341911, "min": 249.91530399984185, "max": 257.02331800039246}, "cpu_ms_per_frame": 709.7344762499997, "rss_mb": {"median": 347.95703125, "max": 347.96484375}, "cpu_freq_mhz": {"min": 1800.0, "max": 1800.0}, "cpu_temp_c": {"start": 59.4, "end": 61.348}, "throttled": {"start": "0x0", "end": "0x0"}, "host": {"platform": "Linux-6.18.50+rpt-rpi-v8-aarch64-with-glibc2.41", "machine": "aarch64", "processor": "", "cpu_count_logical": 4, "cpu_count_physical": 4, "python": "3.11.17", "onnxruntime": "1.30.0", "opencv": "4.12.0", "numpy": "2.2.6", "device_model": "Raspberry Pi 4 Model B Rev 1.5"}}
+PHASE {"cell": "rec-int8pt_live-int8pt", "phase": "idle", "event": "start", "t": 1794788873.471179, "cpu_temp_c": 60.861}
+PHASE {"cell": "rec-int8pt_live-int8pt", "phase": "idle", "event": "end", "t": 1794788883.4723604, "cpu_temp_c": 53.556}
+POWER done
