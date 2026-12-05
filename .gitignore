@@ -35,6 +35,7 @@ data/
 *.zip
 # ...except generated plots (ROC/DET, Pareto) — these contain no faces
 !**/results/**/*.png
+!finalReport/figures/*.png
 # ...and the team videos
 !Version1/private/*.mp4
 !Version1/private/*.webm
