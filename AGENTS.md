@@ -62,7 +62,7 @@ Accept only if the face is live **and** matches the enrolled embedding (cosine s
 
 ## Data
 
-All local and git-ignored. Results files hold scores only; team members appear as `p01` (Mabel), `p02` (Simion), `p03` (Alphanso; confirmed by cross-session embeddings), mapping in `private/pseudonyms.json`. The team's own folder names number people differently (Simion = p1): map by name, never by those numbers.
+Team videos (`Version1/private/*.mp4|webm`, `private/session2/`) are committed; public datasets, cached crops, `reference.jpg` and `pseudonyms.json` stay local and git-ignored. Results files hold scores only; team members appear as `p01` (Mabel), `p02` (Simion), `p03` (Alphanso; confirmed by cross-session embeddings), mapping in `private/pseudonyms.json`. The team's own folder names number people differently (Simion = p1): map by name, never by those numbers.
 
 | Dataset | Location | Used for |
 |---|---|---|
@@ -110,7 +110,7 @@ Plots: ROC/DET (FP32 vs INT8), Pareto (accuracy vs latency), subgroup degradatio
 - **Never report a single latency number.** Report p50, p95, and spread. Exclude warm-up.
 - **Script every benchmark.** No manual runs. Commit raw logs (CSV/JSON) next to processed results.
 - **Pin versions** (Python, PyTorch, ONNX Runtime, TFLite) and record the exact Pi model, OS, webcam, and power meter.
-- **No face images in the repo.** Public benchmark datasets are referenced by version; any team-captured images stay local, consented, and undistributed.
+- **Public benchmark datasets are not committed.** They are referenced by version (commit or SHA-256 in `configs/models.lock.json`).
 - **Don't invent numbers.** If a result isn't measured, say so.
 
 ## Known risks

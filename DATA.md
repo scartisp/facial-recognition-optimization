@@ -14,18 +14,19 @@ Everything below is either in this repository or linked to its public source wit
 | LFW deep-funneled | Verification test (6,000 pairs) | [Kaggle `jessicali9530/lfw-dataset`](https://www.kaggle.com/datasets/jessicali9530/lfw-dataset) | `archive.zip` SHA-256 in [configs/models.lock.json](configs/models.lock.json) | Pair list ([lfw_pairs.json](Version1/results/raw/dataset_manifests/lfw_pairs.json)), per-image manifest |
 | MSU-MFSD first-frame subset (unofficial copy) | Liveness test | [github.com/sunny3/MSU-MFSD](https://github.com/sunny3/MSU-MFSD) | Commit in [configs/models.lock.json](configs/models.lock.json) | Per-image manifest |
 | Kaggle anti-spoofing, free 45-file sample | Liveness test, combined pipeline | [Kaggle `tapakah68/anti-spoofing`](https://www.kaggle.com/datasets/tapakah68/anti-spoofing) | `archive.zip` SHA-256 in [configs/models.lock.json](configs/models.lock.json) | Per-frame manifest |
-| Team videos, session 1 (3 people; live, phone-screen replay; bright, dim) | **Calibration** (first 4 s of p01/p02 videos), liveness and combined-pipeline test (rest) | Not public | n/a | Per-frame manifest, calibration manifest, all scores |
-| Team videos, session 2 (3 people; live, paper photo; bright, dim; glasses, no glasses) | Test only | Not public | n/a | Per-frame manifest, all scores |
+| Team videos, session 1 (3 people; live, phone-screen replay; bright, dim) | **Calibration** (first 4 s of p01/p02 videos), liveness and combined-pipeline test (rest) | [Version1/private/](Version1/private/) | this repo | Videos, per-frame manifest, calibration manifest, all scores |
+| Team videos, session 2 (3 people; live, paper photo; bright, dim; glasses, no glasses) | Test only | [Version1/private/session2/](Version1/private/session2/) | this repo | Videos, per-frame manifest, all scores |
 
 **Not redistributed here:**
 - **Images and videos of the public datasets.** They have their own licences and download terms; get
   them from the links above and check the hashes. CelebA-Spoof (the liveness model's training set) is
   deliberately not used for testing.
-- **Team videos.** They show the faces of team members who consented to use within this project only.
-  People appear in every results file as pseudonyms `p01`, `p02`, `p03`. The per-frame manifests list
-  exactly which frames were used, so the metrics can be checked against the committed scores.
-- **Cached face crops** (`private/cache/*.npz`) for the same reason; `eval/prepare_data.py` rebuilds
-  them from the datasets.
+- **Cached face crops** (`private/cache/*.npz`); `eval/prepare_data.py` rebuilds them from the
+  datasets and team videos.
+
+**Team videos** are in the repo (`<name>_<kind>_<lighting>[_<glasses>].<mp4|webm>`). Results files
+name people by pseudonym: mabel = `p01`, simion = `p02`, alphanso = `p03`. The per-frame manifests
+list exactly which frames of each video were used for calibration and test.
 
 ### Sample manifests (which frames were calibration and test)
 

@@ -20,8 +20,8 @@ models/
 *.pt
 *.params
 
-# Face images: never commit (see AGENTS.md)
-private/
+# Face images and datasets: not committed, except the team videos below
+**/private/*
 data/
 *.jpg
 *.jpeg
@@ -35,6 +35,11 @@ data/
 *.zip
 # ...except generated plots (ROC/DET, Pareto) — these contain no faces
 !**/results/**/*.png
+# ...and the team videos
+!Version1/private/*.mp4
+!Version1/private/*.webm
+!Version1/private/session2/
+!Version1/private/session2/*.mp4
 
 # Editors / OS
 .vscode/

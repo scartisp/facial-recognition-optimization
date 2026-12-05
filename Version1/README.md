@@ -43,7 +43,7 @@ the Pi needs key-based SSH and the same bench/bench.py and app/pipeline.py as th
   python eval\power_analysis.py --combine <6 runs> --name detector   -> results\processed\power_pi_detector.csv
   python eval/compare_runs.py --a pc --b pi     do Pi outputs match the committed PC results?
 
-Data (all local, git-ignored, never shared):
+Data (team videos are committed; everything else is local and git-ignored):
 - private\<name>_<live|print|screen>_<bright|dim>.<mp4|webm>   team videos (first 4 s = calibration only)
 - private\session2\<name>_<live|print>_<bright|dim>_<glasses|noglasses>.mp4   second session, test only
   (python eval\prepare_data.py --only session2; every name must already be in private\pseudonyms.json)
