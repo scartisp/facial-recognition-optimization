@@ -1,0 +1,19 @@
+cell,phase,event,t_pi,t_pc,extra
+baseline,idle,start,1794788756.895,1794788757.046,"{""cpu_temp_c"": 44.79}"
+baseline,idle,end,1794788776.895,1794788777.046,"{""cpu_temp_c"": 43.329}"
+rec-fp32_live-fp32,load,start,1794788778.435,1794788778.585,{}
+rec-fp32_live-fp32,load,end,1794788787.817,1794788787.971,"{""rss_mb"": 1998.8203125}"
+rec-fp32_live-fp32,warmup,start,1794788787.817,1794788787.971,{}
+rec-fp32_live-fp32,warmup,end,1794788798.926,1794788799.079,{}
+rec-fp32_live-fp32,sustained,start,1794788798.929,1794788799.079,"{""cpu_temp_c"": 55.504}"
+rec-fp32_live-fp32,sustained,end,1794788819.082,1794788819.234,"{""frames"": 91, ""cpu_temp_c"": 58.913}"
+rec-fp32_live-fp32,idle,start,1794788819.730,1794788819.883,"{""cpu_temp_c"": 55.504}"
+rec-fp32_live-fp32,idle,end,1794788829.731,1794788829.885,"{""cpu_temp_c"": 50.634}"
+rec-int8pt_live-int8pt,load,start,1794788831.277,1794788831.429,{}
+rec-int8pt_live-int8pt,load,end,1794788840.414,1794788840.568,"{""rss_mb"": 332.57421875}"
+rec-int8pt_live-int8pt,warmup,start,1794788840.414,1794788840.569,{}
+rec-int8pt_live-int8pt,warmup,end,1794788852.972,1794788853.130,{}
+rec-int8pt_live-int8pt,sustained,start,1794788852.975,1794788853.130,"{""cpu_temp_c"": 59.4}"
+rec-int8pt_live-int8pt,sustained,end,1794788873.128,1794788873.281,"{""frames"": 80, ""cpu_temp_c"": 61.348}"
+rec-int8pt_live-int8pt,idle,start,1794788873.471,1794788873.625,"{""cpu_temp_c"": 60.861}"
+rec-int8pt_live-int8pt,idle,end,1794788883.472,1794788883.627,"{""cpu_temp_c"": 53.556}"
